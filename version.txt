@@ -1,4 +1,4 @@
-NXCFW v0.15.0
+NXCFW v0.16.0
 
 Atmosphere (v1.12.3)
 Hekate (v6.5.6)
