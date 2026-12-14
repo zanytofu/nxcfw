@@ -1,7 +1,7 @@
 NXCFW v0.15.0
 
 Atmosphere (v1.12.3)
-Hekate (v6.5.5)
+Hekate (v6.5.6)
 Horizon-OC (v2.6.1)
 
 Compatible firmware 23.6.0
