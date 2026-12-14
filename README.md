@@ -19,7 +19,7 @@ This package includes a curated collection of custom firmware components:
 - [FPSLocker](https://github.com/masagrator/FPSLocker)
 - [ReverseNX-RT](https://github.com/dominatorul/ReverseNX-RT)
 - [MissionControl](https://github.com/ndeadly/MissionControl)
-- [Sphaira](https://github.com/ITotalJustice/sphaira)
+- [Sphaira](https://github.com/NaGaa95/sphaira)
 - [AIO Switch Updater](https://github.com/HamletDuFromage/aio-switch-updater)
 - [Lockpick_RCM_Pro](https://github.com/sthetix/Lockpick_RCM_Pro)
 - [TegraExplorer-Ext](https://github.com/sthetix/TegraExplorer-Ext)
