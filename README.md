@@ -4,6 +4,12 @@
 
 Custom firmware pack for Nintendo Switch.
 
+I put nxcfw together for my own Switch and made it public for easier updates. I don't expect many people to use it, but I figured someone else might find it useful too.
+
+The pack reflects my own preferences, so I'll most likely decline requests for new packages or features.
+
+That said, if you run into any problems with nxcfw on your Switch or just want to chat, feel free to [open an issue](https://github.com/zanytofu/nxcfw/issues).
+
 ## Overview
 
 This package includes a curated collection of custom firmware components:
